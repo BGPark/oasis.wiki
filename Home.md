@@ -2,6 +2,6 @@ Welcome to the oasis wiki!
 
 # Study room
 
-# Trouble Shootings!!
+# [[_trouble_shotting]]
 
 # references
