@@ -1,7 +1,7 @@
 Welcome to the oasis wiki!
 
-# Study room
+# [[Study room]]
 
-# [[_trouble_shotting]]
+# [[trouble_shotting]]
 
-# references
+# [[references]]
